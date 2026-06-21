@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Appointments</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="my style.css">
+</head>
+<body>
+
+<header>
+  <h1>Appointments</h1>
+  <a href="hospital management system.html">Home</a>
+</header>
+
+<form id="appointmentForm">
+  <input type="text" id="patientName" placeholder="Patient Name" required>
+  <input type="text" id="doctor" placeholder="Doctor Name" required>
+  <input type="date" id="date" required>
+  <button type="submit">Book Appointment</button>
+</form>
+
+<div id="appointmentList"></div>
+
+<script src="appointments.js"></script>
+</body>
+</html>
